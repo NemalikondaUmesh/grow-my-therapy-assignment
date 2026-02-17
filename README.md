@@ -1,35 +1,71 @@
 # Grow My Therapy – Front-End Internship Assignment
 
-This project is a full homepage clone and creative redesign of the Lilac Squarespace template, completed as part of the Grow My Therapy selection process.
+This project is a homepage clone and creative redesign completed as part of Stage 2 of the Grow My Therapy internship selection process.
+
+The original layout was cloned from the Lilac Squarespace template, then redesigned using the provided therapist profile for Dr. Maya Reynolds, PsyD.
+
+---
+
+## Live Website
+
+https://grow-my-therapy-bj8ezjic1-umeshnemalikondas-projects.vercel.app/
+
+---
 
 ## Tech Stack
+
 - Next.js (App Router)
 - Tailwind CSS
 - React
 - Deployed on Vercel
 
-## Project Overview
+---
 
-The assignment involved:
+## Assignment Breakdown
 
-1. Pixel-accurate cloning of the original Lilac template layout
-2. Complete redesign using Dr. Maya Reynolds' therapist profile
-3. Custom color system and typography refinement
-4. SEO-focused copywriting based on provided profile
-5. Added custom "Our Office" section
-6. Interactive FAQ section (expand/collapse)
-7. Fully responsive design across desktop and mobile
+### 1. Homepage Clone
+- Recreated layout structure and hierarchy of the Lilac template
+- Maintained consistent spacing and responsive grid behavior
+- Fully responsive across desktop and mobile
 
-## Key Improvements
+### 2. Creative Redesign
+- Replaced lilac theme with a green-beige color system
+- Updated typography and visual hierarchy
+- Rewrote all homepage copy based strictly on Dr. Maya Reynolds’ profile
+- Implemented location-based SEO (Santa Monica, CA, Anxiety Therapy, Trauma Therapy)
 
-- Cohesive green-beige design system
-- Structured spacing and visual hierarchy
-- Conversion-focused CTA sections
-- Clean reusable component architecture
+### 3. Custom Section
+- Added a new “Our Office” section
+- Integrated therapist office imagery
+- Maintained consistent spacing and visual rhythm
 
-## Live Demo
+### 4. Interactive Features
+- Expand/collapse FAQ section
+- Hover interactions for buttons and cards
+- Structured reusable components
 
-(Add your Vercel link here)
+---
+
+## Design Decisions
+
+- Calm green (#2F6F4E) used as primary accent color to reflect emotional grounding
+- Soft beige (#F2EEE9) used for section contrast and warmth
+- Large light-weight headings for a modern therapy brand feel
+- Conversion-focused CTA sections placed strategically
+- Circular imagery used for visual cohesion across hero and intro sections
+
+---
+
+## Responsiveness
+
+The site has been tested across:
+- Desktop
+- Tablet
+- Mobile
+
+All sections adapt using Tailwind grid and spacing utilities.
+
+---
 
 ## Author
 
