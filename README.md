@@ -8,7 +8,7 @@ The original layout was cloned from the Lilac Squarespace template, then redesig
 
 ## Live Website
 
-https://your-vercel-link-here
+https://grow-my-therapy-bj8ezjic1-umeshnemalikondas-projects.vercel.app/
 
 ---
 
